@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Focus &amp; Progress Tracker</title><meta name="theme-color" content="#0f111a"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="styles.css"></head><body>
+<div id="splash" role="dialog" aria-label="Welcome"><svg viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="154" fill="none" stroke="#7c5cff" stroke-width="23"/><circle cx="256" cy="256" r="61" fill="#7c5cff"/></svg>
+<blockquote>“When performance is measured, performance improves. When performance is measured and reported, the rate of improvement accelerates.”<cite>— Thomas S. Monson</cite></blockquote><div class="hint">Tap to continue</div></div>
+<script>(function(){var s=document.getElementById('splash');function h(){if(!s||s.classList.contains('out'))return;s.classList.add('out');setTimeout(function(){s.remove()},700)}s.addEventListener('click',h);document.addEventListener('keydown',h);setTimeout(h,6000)})()</script>
+<nav id="nav"><div class="brand">◎ Focus</div>
+<button data-v="today"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span>Today</span></button>
+<button data-v="time"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Timetable</span></button>
+<button data-v="prog"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Progress</span></button>
+<button data-v="set"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><span>Settings</span></button></nav>
+<main id="app"></main><dialog id="dlg"></dialog>
+<script src="db.js"></script><script src="app.js"></script></body></html>
